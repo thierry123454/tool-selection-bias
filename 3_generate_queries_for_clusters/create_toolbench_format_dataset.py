@@ -13,8 +13,8 @@ ORIGINAL_QUERIES_2 = "../data/instruction/G2_query.json"
 ORIGINAL_QUERIES_3 = "../data/instruction/G3_query.json"
 TOOLENV_ROOT       = "../data/toolenv/tools"
 SHUFFLE = "cycle"
-OUTPUT_PATH = f"toolbench_bias_queries_{SHUFFLE}.json"
-HOLDOUT = [6,8,9,10]
+OUTPUT_PATH = f"toolbench_bias_queries_{SHUFFLE}_test.json"
+HOLDOUT = [6]
 # ──────────────────────────────────────────────────────────────────────────
 
 def load_file(path):
