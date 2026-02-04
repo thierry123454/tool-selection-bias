@@ -316,14 +316,12 @@ The folder *6_bias_mitigation* contains the code to evaluate our subset-selectio
 
 <h2 id="citation">📚 Citation</h2>
 
-Feel free to cite ToolBench. The paper for this research is still under development.
+You can cite our work using the following BibTeX-formatted citation.
 ```bibtex
-@misc{qin2023toolllm,
-      title={ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs}, 
-      author={Yujia Qin and Shihao Liang and Yining Ye and Kunlun Zhu and Lan Yan and Yaxi Lu and Yankai Lin and Xin Cong and Xiangru Tang and Bill Qian and Sihan Zhao and Runchu Tian and Ruobing Xie and Jie Zhou and Mark Gerstein and Dahai Li and Zhiyuan Liu and Maosong Sun},
-      year={2023},
-      eprint={2307.16789},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI}
+@article{blankenstein2025biasbusters,
+      title={BiasBusters: Uncovering and Mitigating Tool Selection Bias in Large Language Models}, 
+      author={Thierry Blankenstein and Jialin Yu and Zixuan Li and Vassilis Plachouras and Sunando Sengupta and Philip Torr and Yarin Gal and Alasdair Paren and Adel Bibi},
+      year={2026},
+      journal={ICLR},
 }
 ```
